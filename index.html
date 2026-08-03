@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TasteBite | Fresh Food, Happy Days</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <a href="#" class="brand">TasteBite</a>
+        <div class="nav-links">
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="#" class="cart-link">Cart <span id="cart-count">0</span></a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">Fresh • Fast • Flavorful</p>
+        <h1>Comfort food that feels like home.</h1>
+        <p>
+          Enjoy handmade bowls, sizzling plates, and sweet treats made with
+          fresh ingredients every day.
+        </p>
+        <a class="btn" href="#menu">Explore Menu</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="menu" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Popular Picks</p>
+          <h2>Signature dishes</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>Spicy Taco Bowl</h3>
+            <p>Rice, grilled chicken, salsa, guac, and crunchy slaw.</p>
+            <div class="card-footer">
+              <span>$12</span>
+              <button class="add-btn" data-item="Spicy Taco Bowl">Add</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Garden Pasta</h3>
+            <p>Silky noodles with roasted veggies, herbs, and parmesan.</p>
+            <div class="card-footer">
+              <span>$14</span>
+              <button class="add-btn" data-item="Garden Pasta">Add</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Sunny Toast</h3>
+            <p>House sourdough topped with avocado, eggs, and chili flakes.</p>
+            <div class="card-footer">
+              <span>$9</span>
+              <button class="add-btn" data-item="Sunny Toast">Add</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div>
+          <p class="eyebrow">Our Story</p>
+          <h2>Small kitchen, big flavor.</h2>
+          <p>
+            We believe food should be simple, comforting, and made with care.
+            Every plate is prepared fresh to delight your taste buds.
+          </p>
+        </div>
+        <div class="info-box">
+          <h3>Open Daily</h3>
+          <p>11:00 AM – 10:00 PM</p>
+          <h3>Visit Us</h3>
+          <p>123 Flavor Street, Downtown</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <p>Made with love at TasteBite.</p>
+      <p id="status-message" class="status-message">Choose a dish to start your order.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
